@@ -1,0 +1,32 @@
+services:
+  - type: web
+    name: jobhunt-pro
+    env: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: node server.js
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: MONGO_URI
+        sync: false        # you'll paste this in Render dashboard
+      - key: JWT_SECRET
+        sync: false
+      - key: EMAIL_USER
+        sync: false
+      - key: EMAIL_PASS
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_CHAT_ID
+        sync: false
+      - key: SCRAPE_INTERVAL_MINUTES
+        value: 30
+      - key: APPLICANT_NAME
+        value: Lakshya
+      - key: APPLICANT_EMAIL
+        value: connect2lakshya00@gmail.com
+      - key: APPLICANT_PHONE
+        value: "8448744798"
+      - key: PUPPETEER_SKIP_DOWNLOAD
+        value: "true"
